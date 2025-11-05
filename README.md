@@ -14,7 +14,7 @@ This project is a data science application that predicts pharmaceutical prices u
 
 1. Clone the repository:
 ```powershell
-git clone [your-repository-url]
+git clone https://github.com/maitrisavaliya/MediPrice-AI.git
 ```
 
 2. Create a virtual environment (recommended):
